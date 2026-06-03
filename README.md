@@ -146,9 +146,12 @@ function localToday(): string {
 - **State**: React useState/useEffect (no external state library)
 - **Cache**: Node.js fs (서버), localStorage (클라이언트)
 
----
+--
 
 ## 라이선스
 
 Private — 개인/업무 내부 사용 목적
 # foreign-macro
+
+## 예시
+http://localhost:3002/dashboard
